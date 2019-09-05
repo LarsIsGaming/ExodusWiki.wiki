@@ -1,4 +1,4 @@
-# Welcome to the ExodusWiki wiki!
+# Welcome to the Exodus wiki!
 
 ## Release Notes
 
